@@ -1,4 +1,4 @@
-# equipo_02_Bit por bit
+# equipo_01_Bit por bit
 
 "Primero hazlo correcto, luego hazlo rápido."
 
